@@ -32,7 +32,7 @@ jobs:
       - name: Test the WebAssembly module build and its size budget
         run: go test -timeout 20m -run TestModule -v ./cmd/build
       - name: Govulncheck
-        run: go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+        run: env "$(go -C "${{ github.workspace }}/tools/govulncheck" tool -n golang.org/x/vuln/cmd/govulncheck)" ./...
 
   extension:
     runs-on: ubuntu-latest
