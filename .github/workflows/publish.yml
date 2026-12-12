@@ -48,7 +48,7 @@ jobs:
           go-version: '1.27.4'
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "26.14.0"
+          node-version: "26.15.0"
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run package
@@ -69,7 +69,7 @@ jobs:
           name: vsix
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "26.14.0"
+          node-version: "26.15.0"
       # a secret is not readable in an `if:`, so the step that has it says whether it is there
       - name: Publish to the Visual Studio Marketplace
         env:
@@ -92,7 +92,7 @@ jobs:
           name: vsix
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "26.14.0"
+          node-version: "26.15.0"
       - name: Publish to Open VSX
         env:
           OVSX_PAT: ${{ secrets.OVSX_PAT }}
