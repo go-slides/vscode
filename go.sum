@@ -134,8 +134,8 @@ github.com/go-simd/floats v0.33.0 h1:rK7GqtHoIFgJ+iKmOzYu1mjAzEz6EES4xu6/MSm/aEw
 github.com/go-simd/floats v0.33.0/go.mod h1:Aq5a6oY5pUqm9Hpi+iV2nrNmaaUb0rwHvUHIerXWSvA=
 github.com/go-simd/highway v0.0.14 h1:O3HPG00qgLGlrQyYBlMGyLYsuzZrqHA4+XNptPjV5gs=
 github.com/go-simd/highway v0.0.14/go.mod h1:t5XBPxqa10Lnj0frQS7Ur0JaN+/CckEmm5HXrqBDxXA=
-github.com/go-slides/slides v0.32.1 h1:DlwmYkVYxMljP5wgbJQ1l4IyROb0PBHqT/eOTSV8C1Q=
-github.com/go-slides/slides v0.32.1/go.mod h1:Qaw+I8vez6wRrhDbIfEnjdDGmwjVyIcjxrHMi0MAFFQ=
+github.com/go-slides/slides v0.32.2 h1:+hZUveAeTycUHJFW7SeqAEKHFQHerSQEozBfIBCFqBM=
+github.com/go-slides/slides v0.32.2/go.mod h1:Qaw+I8vez6wRrhDbIfEnjdDGmwjVyIcjxrHMi0MAFFQ=
 github.com/go-sourcemap/sourcemap v2.1.4+incompatible h1:a+iTbH5auLKxaNwQFg0B+TCYl6lbukKPc7b5x0n1s6Q=
 github.com/go-sourcemap/sourcemap v2.1.4+incompatible/go.mod h1:F8jJfvm2KbVjc5NqelyYJmf/v5J0dwNLS2mL4sNA1Jg=
 github.com/go-test/deep v1.1.0 h1:WOcxcdHcvdgThNXjw0t76K42FXTU7HpNQWHpA2HHNlg=

@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/andybalholm/brotli v1.3.0
-	github.com/go-slides/slides v0.32.1
+	github.com/go-slides/slides v0.32.2
 	github.com/spf13/cobra v1.10.2
 )
 
